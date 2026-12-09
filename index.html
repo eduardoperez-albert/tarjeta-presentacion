@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>Tarjeta De Presentacion</title>
+</head>
+<body>
+    <header>
+        <h1>JavaScript!</h1>
+    </header>
+
+    <section>
+        <div id="contenedorTarjeta">
+            <div class="tarjeta">
+                <img src="image/fondo.jpg" alt="Fondo tarjeta">
+                <div class="textos-tarjeta">
+                    <h2 id="textoNombre"></h2>
+                    <p id="textoPuesto"></p>
+                </div>
+            </div>
+            <button onclick="abrirModal()">Editar</button>
+        </div>
+    </section>
+
+    <div id="modal" class="fondo-modal oculto">
+        <div class="ventana-modal">
+            <input type="text" id="nombre" placeholder="Nombre del Representante">
+            <input type="text" id="puesto" placeholder="Puesto del Representante">
+            <button onclick="crearTarjeta()">Mostrar</button>
+        </div>
+    </div>
+
+
+    </div>
+
+    <footer>
+        ***
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
